@@ -1,0 +1,92 @@
+[
+  {
+    "match_id": 303524,
+    "event_type": "Pass",
+    "id": "ba93c93a-53a7-4f83-ae30-ff95b71fd086",
+    "index": 3207,
+    "period": 2,
+    "timestamp": "00:26:47.559",
+    "play_pattern": "From Free Kick",
+    "position": "Right Midfield",
+    "related_events": [
+      "03b9175c-4adb-4eba-8f93-1f5624f68c3f"
+    ],
+    "location": [
+      117.1,
+      59.1
+    ],
+    "end_location": [
+      116.2,
+      43.6
+    ],
+    "length": 15.526107,
+    "angle": -1.6287957,
+    "height": "Ground Pass",
+    "body_part": "Right Foot",
+    "cut_back": null,
+    "cross": true,
+    "team": "Atlético Madrid",
+    "player": "Ángel Martín Correa"
+  },
+  {
+    "match_id": 303524,
+    "event_type": "Shot_after_pass_from_zone",
+    "id": "2990d6ee-6b3a-442b-a1b8-95c8051ee291",
+    "index": 3210,
+    "period": 2,
+    "timestamp": "00:26:47.998",
+    "play_pattern": "From Free Kick",
+    "position": "Right Center Forward",
+    "related_events": [
+      "088761e7-4433-45bd-8387-b3fc3e9d7331",
+      "983c560e-afcf-4dbf-a43a-1cbc417e1a59",
+      "9ea5adca-dbbc-4495-a136-c222264981e9"
+    ],
+    "location": [
+      115.3,
+      47.7
+    ],
+    "end_location": [
+      115.7,
+      40.1
+    ],
+    "outcome": "Blocked",
+    "first_time": true,
+    "technique": "Normal",
+    "body_part": "Right Foot",
+    "shot_type": "Open Play",
+    "xg": 0.063819945,
+    "team": "Atlético Madrid",
+    "player": "Álvaro Borja Morata Martín"
+  },
+  {
+    "match_id": 303524,
+    "event_type": "Shot_direct_from_zone",
+    "id": "2db5538b-f180-42b5-bce2-6795bbd76fd6",
+    "index": 3214,
+    "period": 2,
+    "timestamp": "00:26:50.831",
+    "play_pattern": "From Free Kick",
+    "position": "Right Back",
+    "related_events": [
+      "328af5e3-16ed-4e48-949c-4d787d3d8704",
+      "a2eeca92-6737-49eb-a6fa-abb9d8c34eac"
+    ],
+    "location": [
+      115.6,
+      55.7
+    ],
+    "end_location": [
+      118.1,
+      47.7
+    ],
+    "outcome": "Blocked",
+    "first_time": true,
+    "technique": "Half Volley",
+    "body_part": "Right Foot",
+    "shot_type": "Open Play",
+    "xg": 0.008270311,
+    "team": "Atlético Madrid",
+    "player": "Kieran Trippier"
+  }
+]

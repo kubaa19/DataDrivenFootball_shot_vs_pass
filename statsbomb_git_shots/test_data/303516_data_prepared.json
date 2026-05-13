@@ -1,0 +1,766 @@
+{
+  "id" : "f610f868-c5db-4fa9-b1d4-deafc88b256d",
+  "index" : 929,
+  "period" : 1,
+  "timestamp" : "00:23:18.343",
+  "minute" : 23,
+  "second" : 18,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 50,
+  "possession_team" : {
+    "id" : 209,
+    "name" : "Celta Vigo"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 209,
+    "name" : "Celta Vigo"
+  },
+  "player" : {
+    "id" : 5217,
+    "name" : "Iago Aspas Juncal"
+  },
+  "position" : {
+    "id" : 22,
+    "name" : "Right Center Forward"
+  },
+  "location" : [ 115.3, 60.9 ],
+  "duration" : 0.046357,
+  "related_events" : [ "4306de41-f179-4e54-8c9e-ecb60e0c05dd" ],
+  "pass" : {
+    "length" : 2.1213202,
+    "angle" : -1.4288993,
+    "height" : {
+      "id" : 2,
+      "name" : "Low Pass"
+    },
+    "end_location" : [ 115.6, 58.8 ],
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "outcome" : {
+      "id" : 9,
+      "name" : "Incomplete"
+    }
+  }
+},
+{
+  "id" : "4306de41-f179-4e54-8c9e-ecb60e0c05dd",
+  "index" : 930,
+  "period" : 1,
+  "timestamp" : "00:23:18.389",
+  "minute" : 23,
+  "second" : 18,
+  "type" : {
+    "id" : 6,
+    "name" : "Block"
+  },
+  "possession" : 50,
+  "possession_team" : {
+    "id" : 209,
+    "name" : "Celta Vigo"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 5211,
+    "name" : "Jordi Alba Ramos"
+  },
+  "position" : {
+    "id" : 6,
+    "name" : "Left Back"
+  },
+  "location" : [ 4.5, 21.3 ],
+  "duration" : 0.0,
+  "related_events" : [ "f610f868-c5db-4fa9-b1d4-deafc88b256d" ]
+}, {
+  "id" : "11d44895-0a41-4bb6-9316-72cee616a564",
+  "index" : 931,
+  "period" : 1,
+  "timestamp" : "00:23:19.129",
+  "minute" : 23,
+  "second" : 19,
+  "type" : {
+    "id" : 23,
+    "name" : "Goal Keeper"
+  },
+  "possession" : 50,
+  "possession_team" : {
+    "id" : 209,
+    "name" : "Celta Vigo"
+  },
+  "play_pattern" : {
+    "id" : 1,
+    "name" : "Regular Play"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 20055,
+    "name" : "Marc-André ter Stegen"
+  },
+  "position" : {
+    "id" : 1,
+    "name" : "Goalkeeper"
+  },
+  "location" : [ 1.4, 37.0 ],
+  "duration" : 0.0,
+  "goalkeeper" : {
+    "body_part" : {
+      "id" : 35,
+      "name" : "Both Hands"
+    },
+    "type" : {
+      "id" : 31,
+      "name" : "Save"
+    },
+    "outcome" : {
+      "id" : 53,
+      "name" : "In Play Safe"
+    },
+    "technique" : {
+      "id" : 45,
+      "name" : "Diving"
+    },
+    "position" : {
+      "id" : 44,
+      "name" : "Set"
+    }
+  }
+}
+
+
+
+
+
+
+  {
+    "match_id": 303516,
+    "event_type": "Pass",
+    "id": "efa2f572-d095-41b1-98f3-501e38198d7b",
+    "index": 1350,
+    "period": 1,
+    "timestamp": "00:35:48.613",
+    "play_pattern": "From Corner",
+    "position": "Center Defensive Midfield",
+    "related_events": [
+      "298db964-95ce-4d0d-a683-7cc1c2b5d0da",
+      "f5678f0e-496f-4318-8adb-0e198df0bb36"
+    ],
+    "location": [
+      114.7,
+      58.2
+    ],
+    "end_location": [
+      108.3,
+      44.3
+    ],
+    "length": 15.302614,
+    "angle": -2.0022912,
+    "height": "Ground Pass",
+    "body_part": "Right Foot",
+    "cut_back": true,
+    "cross": true,
+    "team": "Barcelona",
+    "player": "Ivan Rakitić"
+  },
+  {
+  "id" : "298db964-95ce-4d0d-a683-7cc1c2b5d0da",
+  "index" : 1351,
+  "period" : 1,
+  "timestamp" : "00:35:49.328",
+  "minute" : 35,
+  "second" : 49,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 68,
+  "possession_team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "play_pattern" : {
+    "id" : 2,
+    "name" : "From Corner"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 5246,
+    "name" : "Luis Alberto Suárez Díaz"
+  },
+  "position" : {
+    "id" : 23,
+    "name" : "Center Forward"
+  },
+  "location" : [ 108.3, 44.3 ],
+  "related_events" : [ "efa2f572-d095-41b1-98f3-501e38198d7b" ]
+}, 
+{
+  "id" : "abb06e12-3388-4b0d-8138-cf54c03efb4d",
+  "index" : 1352,
+  "period" : 1,
+  "timestamp" : "00:35:49.328",
+  "minute" : 35,
+  "second" : 49,
+  "type" : {
+    "id" : 16,
+    "name" : "Shot"
+  },
+  "possession" : 68,
+  "possession_team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "play_pattern" : {
+    "id" : 2,
+    "name" : "From Corner"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 5246,
+    "name" : "Luis Alberto Suárez Díaz"
+  },
+  "position" : {
+    "id" : 23,
+    "name" : "Center Forward"
+  },
+  "location" : [ 107.2, 44.1 ],
+  "duration" : 0.154093,
+  "related_events" : [ "09b56585-6db2-4e9a-8179-c1eba73f49ed", "9a94bf40-c920-4f71-be06-f14981b9638c" ],
+  "shot" : {
+    "statsbomb_xg" : 0.09099095,
+    "end_location" : [ 109.5, 44.1 ],
+    "key_pass_id" : "efa2f572-d095-41b1-98f3-501e38198d7b",
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "type" : {
+      "id" : 87,
+      "name" : "Open Play"
+    },
+    "outcome" : {
+      "id" : 96,
+      "name" : "Blocked"
+    },
+    "first_time" : true,
+    "technique" : {
+      "id" : 93,
+      "name" : "Normal"
+    },
+    "freeze_frame" : [ {
+      "location" : [ 106.7, 39.2 ],
+      "player" : {
+        "id" : 41116,
+        "name" : "Jacobo González Rodrigañez"
+      },
+      "position" : {
+        "id" : 8,
+        "name" : "Left Wing Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.0, 53.1 ],
+      "player" : {
+        "id" : 6799,
+        "name" : "Brais Méndez Portela"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 110.3, 44.2 ],
+      "player" : {
+        "id" : 12555,
+        "name" : "Okay Yokuşlu"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 108.3, 43.2 ],
+      "player" : {
+        "id" : 22029,
+        "name" : "Kevin Vázquez Comesaña"
+      },
+      "position" : {
+        "id" : 7,
+        "name" : "Right Wing Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 113.3, 36.8 ],
+      "player" : {
+        "id" : 11388,
+        "name" : "Néstor Alejandro Araújo Razo"
+      },
+      "position" : {
+        "id" : 4,
+        "name" : "Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 118.7, 43.1 ],
+      "player" : {
+        "id" : 6795,
+        "name" : "Rubén Blanco Veiga"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 102.8, 69.1 ],
+      "player" : {
+        "id" : 5194,
+        "name" : "Fyodor Smolov"
+      },
+      "position" : {
+        "id" : 24,
+        "name" : "Left Center Forward"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 109.7, 63.4 ],
+      "player" : {
+        "id" : 6609,
+        "name" : "Denis Suárez Fernández"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 113.7, 53.9 ],
+      "player" : {
+        "id" : 5470,
+        "name" : "Ivan Rakitić"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 114.7, 42.5 ],
+      "player" : {
+        "id" : 24273,
+        "name" : "Jorge Sáenz de Miera Colmeiro"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 98.3, 53.8 ],
+      "player" : {
+        "id" : 5217,
+        "name" : "Iago Aspas Juncal"
+      },
+      "position" : {
+        "id" : 22,
+        "name" : "Right Center Forward"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 106.9, 41.2 ],
+      "player" : {
+        "id" : 16555,
+        "name" : "Joseph Aidoo"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 106.6, 66.6 ],
+      "player" : {
+        "id" : 5503,
+        "name" : "Lionel Andrés Messi Cuccittini"
+      },
+      "position" : {
+        "id" : 17,
+        "name" : "Right Wing"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 104.7, 38.9 ],
+      "player" : {
+        "id" : 8206,
+        "name" : "Arturo Erasmo Vidal Pardo"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 114.9, 43.1 ],
+      "player" : {
+        "id" : 5492,
+        "name" : "Samuel Yves Umtiti"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 112.9, 34.4 ],
+      "player" : {
+        "id" : 5213,
+        "name" : "Gerard Piqué Bernabéu"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 105.9, 38.6 ],
+      "player" : {
+        "id" : 30756,
+        "name" : "Anssumane Fati"
+      },
+      "position" : {
+        "id" : 21,
+        "name" : "Left Wing"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 89.0, 61.6 ],
+      "player" : {
+        "id" : 24841,
+        "name" : "Ricard Puig Martí"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "teammate" : true
+    } ]
+  }
+}
+
+
+
+
+
+  {
+    "match_id": 303516,
+    "event_type": "Pass",
+    "id": "efa2f572-d095-41b1-98f3-501e38198d7b",
+    "index": 2350,
+    "period": 1,
+    "timestamp": "00:35:48.613",
+    "play_pattern": "From Corner",
+    "position": "Center Defensive Midfield",
+    "related_events": [
+      "298db964-95ce-4d0d-a683-7cc1c2b5d0da",
+      "f5678f0e-496f-4318-8adb-0e198df0bb36"
+    ],
+    "location": [
+      114.7,
+      58.2
+    ],
+    "end_location": [
+      108.3,
+      44.3
+    ],
+    "length": 15.302614,
+    "angle": -2.0022912,
+    "height": "Ground Pass",
+    "body_part": "Right Foot",
+    "cut_back": true,
+    "cross": true,
+    "team": "Barcelona",
+    "player": "Ivan Rakitić"
+},
+{
+  "id" : "abb06e12-3388-4b0d-8138-cf54c03efb4d",
+  "index" : 2351,
+  "period" : 1,
+  "timestamp" : "00:35:49.328",
+  "minute" : 35,
+  "second" : 49,
+  "type" : {
+    "id" : 16,
+    "name" : "Shot"
+  },
+  "possession" : 68,
+  "possession_team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "play_pattern" : {
+    "id" : 2,
+    "name" : "From Corner"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 5246,
+    "name" : "Luis Alberto Suárez Díaz"
+  },
+  "position" : {
+    "id" : 23,
+    "name" : "Center Forward"
+  },
+  "location" : [ 107.2, 44.1 ],
+  "duration" : 0.154093,
+  "related_events" : [ "09b56585-6db2-4e9a-8179-c1eba73f49ed", "9a94bf40-c920-4f71-be06-f14981b9638c" ],
+  "shot" : {
+    "statsbomb_xg" : 0.09099095,
+    "end_location" : [ 109.5, 44.1 ],
+    "key_pass_id" : "efa2f572-d095-41b1-98f3-501e38198d7b",
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "type" : {
+      "id" : 87,
+      "name" : "Open Play"
+    },
+    "outcome" : {
+      "id" : 96,
+      "name" : "Blocked"
+    },
+    "first_time" : true,
+    "technique" : {
+      "id" : 93,
+      "name" : "Normal"
+    },
+    "freeze_frame" : [ {
+      "location" : [ 106.7, 39.2 ],
+      "player" : {
+        "id" : 41116,
+        "name" : "Jacobo González Rodrigañez"
+      },
+      "position" : {
+        "id" : 8,
+        "name" : "Left Wing Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.0, 53.1 ],
+      "player" : {
+        "id" : 6799,
+        "name" : "Brais Méndez Portela"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 110.3, 44.2 ],
+      "player" : {
+        "id" : 12555,
+        "name" : "Okay Yokuşlu"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 108.3, 43.2 ],
+      "player" : {
+        "id" : 22029,
+        "name" : "Kevin Vázquez Comesaña"
+      },
+      "position" : {
+        "id" : 7,
+        "name" : "Right Wing Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 113.3, 36.8 ],
+      "player" : {
+        "id" : 11388,
+        "name" : "Néstor Alejandro Araújo Razo"
+      },
+      "position" : {
+        "id" : 4,
+        "name" : "Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 118.7, 43.1 ],
+      "player" : {
+        "id" : 6795,
+        "name" : "Rubén Blanco Veiga"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 102.8, 69.1 ],
+      "player" : {
+        "id" : 5194,
+        "name" : "Fyodor Smolov"
+      },
+      "position" : {
+        "id" : 24,
+        "name" : "Left Center Forward"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 109.7, 63.4 ],
+      "player" : {
+        "id" : 6609,
+        "name" : "Denis Suárez Fernández"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 113.7, 53.9 ],
+      "player" : {
+        "id" : 5470,
+        "name" : "Ivan Rakitić"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 114.7, 42.5 ],
+      "player" : {
+        "id" : 24273,
+        "name" : "Jorge Sáenz de Miera Colmeiro"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 98.3, 53.8 ],
+      "player" : {
+        "id" : 5217,
+        "name" : "Iago Aspas Juncal"
+      },
+      "position" : {
+        "id" : 22,
+        "name" : "Right Center Forward"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 106.9, 41.2 ],
+      "player" : {
+        "id" : 16555,
+        "name" : "Joseph Aidoo"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 106.6, 66.6 ],
+      "player" : {
+        "id" : 5503,
+        "name" : "Lionel Andrés Messi Cuccittini"
+      },
+      "position" : {
+        "id" : 17,
+        "name" : "Right Wing"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 104.7, 38.9 ],
+      "player" : {
+        "id" : 8206,
+        "name" : "Arturo Erasmo Vidal Pardo"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 114.9, 43.1 ],
+      "player" : {
+        "id" : 5492,
+        "name" : "Samuel Yves Umtiti"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 112.9, 34.4 ],
+      "player" : {
+        "id" : 5213,
+        "name" : "Gerard Piqué Bernabéu"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 105.9, 38.6 ],
+      "player" : {
+        "id" : 30756,
+        "name" : "Anssumane Fati"
+      },
+      "position" : {
+        "id" : 21,
+        "name" : "Left Wing"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 89.0, 61.6 ],
+      "player" : {
+        "id" : 24841,
+        "name" : "Ricard Puig Martí"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "teammate" : true
+    } ]
+  }
+}
+

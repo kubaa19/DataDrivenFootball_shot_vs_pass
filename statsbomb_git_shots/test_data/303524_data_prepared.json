@@ -1,0 +1,627 @@
+{
+  "id" : "ba93c93a-53a7-4f83-ae30-ff95b71fd086",
+  "index" : 3207,
+  "period" : 2,
+  "timestamp" : "00:26:47.559",
+  "minute" : 71,
+  "second" : 47,
+  "type" : {
+    "id" : 30,
+    "name" : "Pass"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "player" : {
+    "id" : 6377,
+    "name" : "Ángel Martín Correa"
+  },
+  "position" : {
+    "id" : 12,
+    "name" : "Right Midfield"
+  },
+  "location" : [ 117.1, 59.1 ],
+  "duration" : 0.429002,
+  "related_events" : [ "03b9175c-4adb-4eba-8f93-1f5624f68c3f" ],
+  "pass" : {
+    "recipient" : {
+      "id" : 3477,
+      "name" : "Álvaro Borja Morata Martín"
+    },
+    "length" : 15.526107,
+    "angle" : -1.6287957,
+    "height" : {
+      "id" : 1,
+      "name" : "Ground Pass"
+    },
+    "end_location" : [ 116.2, 43.6 ],
+    "cross" : true,
+    "assisted_shot_id" : "2990d6ee-6b3a-442b-a1b8-95c8051ee291",
+    "shot_assist" : true,
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    }
+  }
+}, {
+  "id" : "983c560e-afcf-4dbf-a43a-1cbc417e1a59",
+  "index" : 3208,
+  "period" : 2,
+  "timestamp" : "00:26:47.869",
+  "minute" : 71,
+  "second" : 47,
+  "type" : {
+    "id" : 17,
+    "name" : "Pressure"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 6826,
+    "name" : "Clément Lenglet"
+  },
+  "position" : {
+    "id" : 5,
+    "name" : "Left Center Back"
+  },
+  "location" : [ 2.6, 37.5 ],
+  "duration" : 0.248252,
+  "related_events" : [ "03b9175c-4adb-4eba-8f93-1f5624f68c3f", "2990d6ee-6b3a-442b-a1b8-95c8051ee291" ]
+}, {
+  "id" : "03b9175c-4adb-4eba-8f93-1f5624f68c3f",
+  "index" : 3209,
+  "period" : 2,
+  "timestamp" : "00:26:47.988",
+  "minute" : 71,
+  "second" : 47,
+  "type" : {
+    "id" : 42,
+    "name" : "Ball Receipt*"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "player" : {
+    "id" : 3477,
+    "name" : "Álvaro Borja Morata Martín"
+  },
+  "position" : {
+    "id" : 22,
+    "name" : "Right Center Forward"
+  },
+  "location" : [ 116.2, 43.6 ],
+  "under_pressure" : true,
+  "related_events" : [ "983c560e-afcf-4dbf-a43a-1cbc417e1a59", "ba93c93a-53a7-4f83-ae30-ff95b71fd086" ]
+}, {
+  "id" : "2990d6ee-6b3a-442b-a1b8-95c8051ee291",
+  "index" : 3210,
+  "period" : 2,
+  "timestamp" : "00:26:47.998",
+  "minute" : 71,
+  "second" : 47,
+  "type" : {
+    "id" : 16,
+    "name" : "Shot"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "player" : {
+    "id" : 3477,
+    "name" : "Álvaro Borja Morata Martín"
+  },
+  "position" : {
+    "id" : 22,
+    "name" : "Right Center Forward"
+  },
+  "location" : [ 115.3, 47.7 ],
+  "duration" : 0.758653,
+  "under_pressure" : true,
+  "related_events" : [ "088761e7-4433-45bd-8387-b3fc3e9d7331", "983c560e-afcf-4dbf-a43a-1cbc417e1a59", "9ea5adca-dbbc-4495-a136-c222264981e9" ],
+  "shot" : {
+    "statsbomb_xg" : 0.063819945,
+    "end_location" : [ 115.7, 40.1 ],
+    "key_pass_id" : "ba93c93a-53a7-4f83-ae30-ff95b71fd086",
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "technique" : {
+      "id" : 93,
+      "name" : "Normal"
+    },
+    "first_time" : true,
+    "outcome" : {
+      "id" : 96,
+      "name" : "Blocked"
+    },
+    "type" : {
+      "id" : 87,
+      "name" : "Open Play"
+    },
+    "freeze_frame" : [ {
+      "location" : [ 113.3, 42.4 ],
+      "player" : {
+        "id" : 5199,
+        "name" : "Jorge Resurrección Merodio"
+      },
+      "position" : {
+        "id" : 16,
+        "name" : "Left Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 115.8, 35.1 ],
+      "player" : {
+        "id" : 6841,
+        "name" : "Víctor Machín Pérez"
+      },
+      "position" : {
+        "id" : 24,
+        "name" : "Left Center Forward"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 116.9, 57.0 ],
+      "player" : {
+        "id" : 6377,
+        "name" : "Ángel Martín Correa"
+      },
+      "position" : {
+        "id" : 12,
+        "name" : "Right Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 109.9, 57.8 ],
+      "player" : {
+        "id" : 3308,
+        "name" : "Kieran Trippier"
+      },
+      "position" : {
+        "id" : 2,
+        "name" : "Right Back"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 107.9, 46.1 ],
+      "player" : {
+        "id" : 5470,
+        "name" : "Ivan Rakitić"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 109.7, 35.4 ],
+      "player" : {
+        "id" : 8118,
+        "name" : "Frenkie de Jong"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.7, 39.0 ],
+      "player" : {
+        "id" : 6379,
+        "name" : "Sergi Roberto Carnicer"
+      },
+      "position" : {
+        "id" : 2,
+        "name" : "Right Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.3, 44.1 ],
+      "player" : {
+        "id" : 5213,
+        "name" : "Gerard Piqué Bernabéu"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 119.4, 44.2 ],
+      "player" : {
+        "id" : 20055,
+        "name" : "Marc-André ter Stegen"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 116.0, 47.0 ],
+      "player" : {
+        "id" : 6826,
+        "name" : "Clément Lenglet"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.9, 52.3 ],
+      "player" : {
+        "id" : 17304,
+        "name" : "Héctor Junior Firpo Adames"
+      },
+      "position" : {
+        "id" : 6,
+        "name" : "Left Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 109.9, 48.7 ],
+      "player" : {
+        "id" : 5487,
+        "name" : "Antoine Griezmann"
+      },
+      "position" : {
+        "id" : 21,
+        "name" : "Left Wing"
+      },
+      "teammate" : false
+    } ]
+  }
+},
+
+
+{
+  "id" : "088761e7-4433-45bd-8387-b3fc3e9d7331",
+  "index" : 3211,
+  "period" : 2,
+  "timestamp" : "00:26:48.757",
+  "minute" : 71,
+  "second" : 48,
+  "type" : {
+    "id" : 6,
+    "name" : "Block"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 6379,
+    "name" : "Sergi Roberto Carnicer"
+  },
+  "position" : {
+    "id" : 2,
+    "name" : "Right Back"
+  },
+  "location" : [ 4.4, 40.0 ],
+  "duration" : 0.0,
+  "related_events" : [ "2990d6ee-6b3a-442b-a1b8-95c8051ee291" ],
+  "block" : {
+    "save_block" : true
+  }
+}, {
+  "id" : "9ea5adca-dbbc-4495-a136-c222264981e9",
+  "index" : 3212,
+  "period" : 2,
+  "timestamp" : "00:26:48.877",
+  "minute" : 71,
+  "second" : 48,
+  "type" : {
+    "id" : 23,
+    "name" : "Goal Keeper"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 217,
+    "name" : "Barcelona"
+  },
+  "player" : {
+    "id" : 20055,
+    "name" : "Marc-André ter Stegen"
+  },
+  "position" : {
+    "id" : 1,
+    "name" : "Goalkeeper"
+  },
+  "location" : [ 0.7, 35.9 ],
+  "duration" : 0.0,
+  "related_events" : [ "2990d6ee-6b3a-442b-a1b8-95c8051ee291" ],
+  "goalkeeper" : {
+    "end_location" : [ 0.7, 35.9 ],
+    "position" : {
+      "id" : 42,
+      "name" : "Moving"
+    },
+    "type" : {
+      "id" : 32,
+      "name" : "Shot Faced"
+    }
+  }
+}, {
+  "id" : "91614f78-2f96-43e9-8e4a-e133a96466c1",
+  "index" : 3213,
+  "period" : 2,
+  "timestamp" : "00:26:50.488",
+  "minute" : 71,
+  "second" : 50,
+  "type" : {
+    "id" : 2,
+    "name" : "Ball Recovery"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "player" : {
+    "id" : 3308,
+    "name" : "Kieran Trippier"
+  },
+  "position" : {
+    "id" : 2,
+    "name" : "Right Back"
+  },
+  "location" : [ 115.8, 57.7 ],
+  "duration" : 0.0
+}, {
+  "id" : "2db5538b-f180-42b5-bce2-6795bbd76fd6",
+  "index" : 3214,
+  "period" : 2,
+  "timestamp" : "00:26:50.831",
+  "minute" : 71,
+  "second" : 50,
+  "type" : {
+    "id" : 16,
+    "name" : "Shot"
+  },
+  "possession" : 138,
+  "possession_team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "play_pattern" : {
+    "id" : 3,
+    "name" : "From Free Kick"
+  },
+  "team" : {
+    "id" : 212,
+    "name" : "Atlético Madrid"
+  },
+  "player" : {
+    "id" : 3308,
+    "name" : "Kieran Trippier"
+  },
+  "position" : {
+    "id" : 2,
+    "name" : "Right Back"
+  },
+  "location" : [ 115.6, 55.7 ],
+  "duration" : 0.415864,
+  "related_events" : [ "328af5e3-16ed-4e48-949c-4d787d3d8704", "a2eeca92-6737-49eb-a6fa-abb9d8c34eac" ],
+  "shot" : {
+    "statsbomb_xg" : 0.008270311,
+    "end_location" : [ 118.1, 47.7 ],
+    "first_time" : true,
+    "outcome" : {
+      "id" : 96,
+      "name" : "Blocked"
+    },
+    "technique" : {
+      "id" : 91,
+      "name" : "Half Volley"
+    },
+    "body_part" : {
+      "id" : 40,
+      "name" : "Right Foot"
+    },
+    "type" : {
+      "id" : 87,
+      "name" : "Open Play"
+    },
+    "freeze_frame" : [ {
+      "location" : [ 117.3, 59.3 ],
+      "player" : {
+        "id" : 6377,
+        "name" : "Ángel Martín Correa"
+      },
+      "position" : {
+        "id" : 12,
+        "name" : "Right Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 118.1, 42.6 ],
+      "player" : {
+        "id" : 5199,
+        "name" : "Jorge Resurrección Merodio"
+      },
+      "position" : {
+        "id" : 16,
+        "name" : "Left Midfield"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 116.0, 38.2 ],
+      "player" : {
+        "id" : 6841,
+        "name" : "Víctor Machín Pérez"
+      },
+      "position" : {
+        "id" : 24,
+        "name" : "Left Center Forward"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 119.6, 44.2 ],
+      "player" : {
+        "id" : 20055,
+        "name" : "Marc-André ter Stegen"
+      },
+      "position" : {
+        "id" : 1,
+        "name" : "Goalkeeper"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 119.9, 48.8 ],
+      "player" : {
+        "id" : 3477,
+        "name" : "Álvaro Borja Morata Martín"
+      },
+      "position" : {
+        "id" : 22,
+        "name" : "Right Center Forward"
+      },
+      "teammate" : true
+    }, {
+      "location" : [ 112.9, 38.4 ],
+      "player" : {
+        "id" : 8118,
+        "name" : "Frenkie de Jong"
+      },
+      "position" : {
+        "id" : 13,
+        "name" : "Right Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 115.9, 44.4 ],
+      "player" : {
+        "id" : 5213,
+        "name" : "Gerard Piqué Bernabéu"
+      },
+      "position" : {
+        "id" : 3,
+        "name" : "Right Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 114.7, 48.1 ],
+      "player" : {
+        "id" : 6826,
+        "name" : "Clément Lenglet"
+      },
+      "position" : {
+        "id" : 5,
+        "name" : "Left Center Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 110.6, 45.8 ],
+      "player" : {
+        "id" : 5470,
+        "name" : "Ivan Rakitić"
+      },
+      "position" : {
+        "id" : 10,
+        "name" : "Center Defensive Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 104.7, 43.9 ],
+      "player" : {
+        "id" : 11392,
+        "name" : "Arthur Henrique Ramos de Oliveira Melo"
+      },
+      "position" : {
+        "id" : 15,
+        "name" : "Left Center Midfield"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 117.6, 55.2 ],
+      "player" : {
+        "id" : 17304,
+        "name" : "Héctor Junior Firpo Adames"
+      },
+      "position" : {
+        "id" : 6,
+        "name" : "Left Back"
+      },
+      "teammate" : false
+    }, {
+      "location" : [ 118.3, 46.7 ],
+      "player" : {
+        "id" : 5487,
+        "name" : "Antoine Griezmann"
+      },
+      "position" : {
+        "id" : 21,
+        "name" : "Left Wing"
+      },
+      "teammate" : false
+    } ]
+  }
+}
